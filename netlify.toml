@@ -1,4 +1,4 @@
-# Plain static site: index.html and img/ are served as-is, no build step.
+# Plain static site: dist/index.html and dist/img/ are served as-is, no build step.
 [build]
   command = "echo 'Static site, nothing to build'"
-  publish = "."
+  publish = "dist"
