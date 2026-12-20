@@ -304,7 +304,7 @@ a.card{color:inherit;text-decoration:none;cursor:pointer}
 .motion .hs .bar,.motion .hs .hint{margin-left:max(16px,calc((100vw - 1008px)/2))}
 .motion .hs .sec-h{width:100%}
 /* phones: these must come after the .motion rules above, or the pinned desktop layout wins and clips the section */
-@media (max-width:760px){.motion .hs .pin{position:static;display:block;height:auto;overflow:visible;padding:80px 0 24px}.motion .hs .track{transform:none!important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding-left:16px;will-change:auto}.motion .hs .bar,.motion .hs .hint,.hs .bar,.hs .hint{display:none}}
+@media (max-width:760px){.motion .hs .pin{position:static;display:block;height:auto;overflow:visible;padding:80px 0 24px}.motion .hs .track{transform:none!important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding-left:16px;scroll-padding-inline:16px;will-change:auto}.motion .hs .bar,.motion .hs .hint,.hs .bar,.hs .hint{display:none}}
 .car .ctl{display:flex;gap:8px}
 .cbtn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--fg);font-size:16px;cursor:pointer;transition:border-color .2s ease,transform .2s ease,opacity .2s ease}
 .cbtn:hover{border-color:var(--muted);transform:scale(1.06)}
